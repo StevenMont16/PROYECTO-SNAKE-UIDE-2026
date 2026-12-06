@@ -1,11 +1,12 @@
-#Proyecto Snake - UIDE 2026
-#Autor: Steven Montalvo
+# Proyecto Snake - UIDE 2026
+# Autor: Steven Montalvo
+# Archivo principal del videojuego
 
-
+from juego import Juego
 
 def main():
-  print(¨Bienvenido al videojuego Snake¨)
+    juego = Juego()
+    juego.ejecutar()
 
-
-if __name__==¨__main__¨:
-  main()
+if __name__ == "__main__":
+    main()
