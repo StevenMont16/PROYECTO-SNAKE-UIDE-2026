@@ -26,13 +26,18 @@ Desarrollar un videojuego funcional mediante la implementación de estructuras d
 
 ## Funcionalidades implementadas
 
-- Movimiento de la serpiente mediante las teclas conocidas como las flechas.
-- Generación aleatoria de alimentos.
+- Menu principal del videojuego.
+- Tres niveles de dificultad.
+- Movimiento de la serpiente.
+- Generacion aleatoria de alimentos.
 - Crecimiento de la serpiente.
-- Sistema de puntuación.
-- Detección de colisiones.
-- Finalización de la partida.
-- Reinicio de la partida mediante la tecla R.
+- Sistema de puntuacion.
+- Record de puntuacion durante la sesion.
+- Deteccion de colisiones.
+- Pausa y continuacion de la partida.
+- Reinicio de la partida.
+- Retorno al menu principal.
+- Interfaz grafica con cuadricula.
 
 ## Arquitectura del software
 
@@ -58,12 +63,17 @@ py -3.13 src/main.py
 
 ## Controles
 
+- 1: Dificultad facil.
+- 2: Dificultad normal.
+- 3: Dificultad dificil.
 - Flechas del teclado: movimiento.
-- R: reiniciar la partida.
-- ESC: salir del videojuego.
+- P: Pausar y continuar.
+- R: Reiniciar la partida.
+- M: Regresar al menu desde la pausa o fin de partida.
+- ESC: Salir del videojuego.
 
 ## Estado del proyecto
 
 Primera etapa de desarrollo: configuración del entorno, codificación inicial, pruebas de funcionamiento y corrección de errores.
 
-El proyecto continuará desarrollándose en las siguientes etapas académicas.
+Segunda etapa: Se creo unas funciones donde los jugadores puedan elegir la dificultad, se mejoro el menu y los colores del videojuego.

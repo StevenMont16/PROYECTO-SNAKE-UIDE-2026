@@ -20,4 +20,3 @@ ROJO = (255, 0, 0)
 
 # Título de la ventana
 TITULO = "Snake - UIDE 2026"
-git
