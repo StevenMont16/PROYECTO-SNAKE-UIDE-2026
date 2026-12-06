@@ -27,7 +27,14 @@ class Juego:
         self.ejecutando = True
         self.fin_juego = False
         self.mensaje = "Fin del juego"
-
+    # Reiniciar la partida
+    def reiniciar(self):
+        self.serpiente = Serpiente()
+        self.alimento = Alimento()
+        self.alimento.regenerar(self.serpiente.cuerpo)
+        self.puntuacion = 0
+        self.fin_juego = False
+        self.mensaje = "Fin del juego"
     # Control del teclado
     def eventos(self):
         direcciones = {
@@ -48,7 +55,8 @@ class Juego:
 
                 if evento.key == pygame.K_ESCAPE:
                     self.ejecutando = False
-
+                elif evento.key == pygame.K_r and self.fin_juego:
+                    self.reiniciar()
                 elif (
                     evento.key in direcciones
                     and not cambio_realizado
@@ -100,6 +108,7 @@ class Juego:
                 self.fin_juego = True
                 self.mensaje = "Has ganado"
 
+    
     # Elementos gráficos del videojuego
     def dibujar(self):
         self.pantalla.fill(NEGRO)
@@ -112,9 +121,9 @@ class Juego:
         )
 
         if self.fin_juego:
-
             texto = self.fuente.render(
-                self.mensaje, True, BLANCO
+                self.mensaje + " - Presiona R para reiniciar",
+                True, BLANCO
             )
 
             posicion = texto.get_rect(
@@ -124,6 +133,8 @@ class Juego:
             self.pantalla.blit(texto, posicion)
 
         pygame.display.flip()
+
+
 
     # Bucle principal del videojuego
     def ejecutar(self):
